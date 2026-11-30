@@ -17,6 +17,12 @@
     "height": 960,
     "srcSet": "/media/agricultural-field-visit-480.webp 480w, /media/agricultural-field-visit-800.webp 800w, /media/agricultural-field-visit-1280.webp 1280w"
   },
+  "/cbel-cover.png": {
+    "src": "/media/cbel-cover-685.webp",
+    "width": 685,
+    "height": 443,
+    "srcSet": "/media/cbel-cover-480.webp 480w, /media/cbel-cover-685.webp 685w"
+  },
   "/chart-data-desk.jpg": {
     "src": "/media/chart-data-desk-1280.webp",
     "width": 1280,

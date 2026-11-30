@@ -130,32 +130,33 @@ work.unshift({
 });
 work.unshift({
   "id": "community-based-experiential-learning",
-  "type": "Research",
-  "title": "Community-based experiential learning in higher education",
-  "fullTitle": "Community-Based Experiential Learning as a Missing Pillar of Competence-Based Higher Education in Uganda: Lessons from Northern Uganda",
-  "summary": "A July 2026 preprint by Ronald Obal exploring community-based experiential learning as a pillar of competence-based higher education in Uganda, drawing lessons from Northern Uganda.",
-  "year": "July 2026",
-  "status": "Preprint",
-  "theme": "Education & protection",
+  "type": "Publication",
+  "title": "Community-based experiential learning in higher education reform",
+  "fullTitle": "Community-Based Experiential Learning as a Missing Pillar of Competence-Based Higher Education Reform in Uganda",
+  "summary": "A 2026 open-access journal article examining community-based experiential learning as a missing pillar of Uganda’s competence-based higher education reform.",
+  "year": "2026",
+  "status": "Published",
+  "theme": "Higher education",
   "skills": [],
   "visual": "publication",
-  "role": "Author — Ronald Obal",
-  "context": "Higher education · Northern Uganda",
-  "detail": "This preprint examines the place of community-based experiential learning in competence-based higher education in Uganda. The work connects higher education with community experience and lessons from Northern Uganda. Version 1 is identified by the DOI below; it is a preprint and has not been presented here as a peer-reviewed journal publication.",
+  "role": "Co-author — Ronald Obal",
+  "context": "Uganda · Community-engaged higher education",
+  "detail": "Published in Discover Education, this conceptual paper examines why community-based experiential learning (CBEL) remains underdeveloped in Uganda’s competence-based higher education reform. It distinguishes CBEL from workplace-integrated learning, develops a framework linking community engagement with competency acquisition and national transformation, and proposes financing, assessment, and research considerations for implementation.",
   "takeaways": [
-    "Focus: community-based experiential learning and competence-based higher education.",
-    "Geographic context: Uganda, with lessons from Northern Uganda.",
-    "Sole author: Ronald Obal; affiliation supplied as Gulu University.",
-    "Preprint version 1 · July 2026 · Creative Commons Attribution 4.0 (CC BY 4.0)."
+    "Community-based experiential learning is distinct from corporate work-integrated learning along power, supervision, economic incentive, and reciprocity continua.",
+    "The framework connects community engagement, experiential learning, competency acquisition, graduate employability, and national transformation.",
+    "The article proposes authentic assessment tools, including e-portfolios, reflective journals, community-partner rubrics, and field presentation vlogs.",
+    "Published open access in Discover Education 5, Article 1 (2026), under Creative Commons Attribution 4.0."
   ],
-  "evidence": "Ronald Obal · Gulu University · July 2026 · Preprint, version 1 · CC BY 4.0 · DOI: 10.21203/rs.3.rs-10314220/v1.",
-  "citation": "Obal, R. (2026). Community-Based Experiential Learning as a Missing Pillar of Competence-Based Higher Education in Uganda: Lessons from Northern Uganda. Preprint, version 1. https://doi.org/10.21203/rs.3.rs-10314220/v1",
-  "source": "https://doi.org/10.21203/rs.3.rs-10314220/v1",
-  "sourceLabel": "Read the preprint",
+  "evidence": "Discover Education · Volume 5, Article 1 · Published 26 November 2026 · Open access · DOI: 10.1007/s44217-026-02482-x.",
+  "citation": "Obal, R., & Okema, J. N. (2026). Community-based experiential learning as a missing pillar of competence-based higher education reform in Uganda. Discover Education, 5, 1. https://doi.org/10.1007/s44217-026-02482-x",
+  "source": "https://doi.org/10.1007/s44217-026-02482-x",
+  "sourceLabel": "Read the publication",
   "featured": true
 });
 const workPhotos={
   'drought-soya-bean':{image:'/agricultural-field-visit.webp',imagePosition:'center 40%',imageCaption:'Agricultural field visit'},
+  'community-based-experiential-learning':{image:'/cbel-cover.png',imagePosition:'center',imageCaption:'Conceptual framework: Community-Based Experiential Learning'},
   'laminopabo-yata':{image:'/Problem.JPG',imagePosition:'center 45%',imageCaption:'Programme planning workshop'},
   'education-child-protection':{image:'/community-work.webp',imagePosition:'center',imageCaption:'Community learning in practice'},
   'parenting-caregiver-support':{image:'/field-photo-04.jpeg',imagePosition:'center 48%',imageCaption:'Community learning in practice'},
@@ -168,4 +169,3 @@ const workPhotos={
 work.forEach(item=>Object.assign(item,workPhotos[item.id]||{}));
 export const types=['All work','Publication','M&E work','Research','Project'];
 export const description='Ronald Obal is a researcher and monitoring & evaluation practitioner in Northern Uganda. Explore publications, programme experience, research projects, and analytical tools.';
-

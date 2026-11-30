@@ -359,7 +359,7 @@ const DataAnalyticsPortfolio = () => {
                 <div className="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center text-[#C9A227]"><Mail /></div>
                 <div>
                   <p className="text-xs font-bold uppercase text-gray-500">Email</p>
-                  <a href="mailto:ronaldobal20@gmail.com" className="hover:text-[#C9A227]">ronaldobal20@gmail.com</a>
+                  <a href="mailto:hello@ronaldobal.com" className="hover:text-[#C9A227]">hello@ronaldobal.com</a>
                 </div>
               </div>
               <div className="flex items-center gap-4">

@@ -30,7 +30,7 @@ export default async function handler(req,res) {
   const {SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, CONTACT_HASH_SECRET, CONTACT_PRIVACY_READY, CONTACT_RETENTION_DAYS} = process.env;
   const days = Number(CONTACT_RETENTION_DAYS || 90);
   if (CONTACT_PRIVACY_READY !== 'true' || !/^https:\/\/[^/]+\.supabase\.co$/.test(SUPABASE_URL || '') || !SUPABASE_SERVICE_ROLE_KEY || !CONTACT_HASH_SECRET || CONTACT_HASH_SECRET.length < 32 || days !== 90) {
-    return res.status(503).json({ok:false,message:'Online enquiries are unavailable. Please email ronaldobal20@gmail.com.'});
+    return res.status(503).json({ok:false,message:'Online enquiries are unavailable. Please email hello@ronaldobal.com.'});
   }
   const ip = String(req.headers['x-vercel-forwarded-for'] || req.headers['x-forwarded-for'] || req.socket?.remoteAddress || 'unknown').split(',')[0].trim();
   const key = createHmac('sha256',CONTACT_HASH_SECRET).update(`${new Date().toISOString().slice(0,10)}:${ip}`).digest('hex');

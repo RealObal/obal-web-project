@@ -84,8 +84,8 @@ export default function Contact() {
                   </div>
                   <div>
                     <h3 className="font-semibold text-[#0A2A43] mb-1">Email</h3>
-                    <a href="mailto:ronaldobal20@gmail.com" className="text-gray-600 hover:text-[#C9A227] transition-colors">
-                      ronaldobal20@gmail.com
+                    <a href="mailto:hello@ronaldobal.com" className="text-gray-600 hover:text-[#C9A227] transition-colors">
+                      hello@ronaldobal.com
                     </a>
                   </div>
                 </div>
