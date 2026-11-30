@@ -2,6 +2,7 @@ import LegalLinks from '../components/LegalLinks';
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, BookOpen } from 'lucide-react';
 import SiteHeader from '../components/SiteHeader';
+import MediaImage from '../components/MediaImage';
 import { Seo } from '../lib/seo';
 import { work } from '../portfolioData.js';
 
@@ -13,8 +14,10 @@ export default function Publications() {
     <h1>Ideas grounded in<br/><em>evidence.</em></h1>
     <p className="collection-intro">Published papers and emerging research in public health, community development, and programme learning.</p>
     <div className="publication-list">{papers.map(paper => <article className="publication-entry" key={paper.id}>
-      <div className="publication-marker"><BookOpen size={28}/><span>{paper.year}</span></div>
-      <div><div className="publication-meta"><span className="eyebrow">{paper.theme}</span><span className={`status ${paper.status.toLowerCase()}`}>{paper.status}</span></div>
+      <Link className="publication-cover" to={`/work/${paper.id}`} aria-label={`View ${paper.fullTitle}`}>
+        {paper.image ? <MediaImage src={paper.image} alt={paper.imageCaption || paper.fullTitle} width={960} height={640}/> : <BookOpen size={28}/>}
+      </Link>
+      <div className="publication-content"><div className="publication-meta"><span className="eyebrow">{paper.theme}</span><span className={`status ${paper.status.toLowerCase()}`}>{paper.status}</span><span className="publication-year">{paper.year}</span></div>
         <h2><Link to={`/work/${paper.id}`}>{paper.fullTitle}</Link></h2>
         <p>{paper.summary}</p>
         <div className="publication-links"><Link className="text-button" to={`/work/${paper.id}`}>Research details<ArrowUpRight size={16}/></Link>{paper.source && <a className="text-button" href={paper.source} target="_blank" rel="noopener noreferrer">{paper.sourceLabel}<ArrowUpRight size={16}/></a>}</div>

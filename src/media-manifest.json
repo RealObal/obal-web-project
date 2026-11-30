@@ -17,6 +17,12 @@
     "height": 960,
     "srcSet": "/media/agricultural-field-visit-480.webp 480w, /media/agricultural-field-visit-800.webp 800w, /media/agricultural-field-visit-1280.webp 1280w"
   },
+  "/cardiac-tamponade-figure.jpg": {
+    "src": "/media/cardiac-tamponade-figure-1005.webp",
+    "width": 1005,
+    "height": 411,
+    "srcSet": "/media/cardiac-tamponade-figure-480.webp 480w, /media/cardiac-tamponade-figure-800.webp 800w, /media/cardiac-tamponade-figure-1005.webp 1005w"
+  },
   "/cbel-cover.png": {
     "src": "/media/cbel-cover-685.webp",
     "width": 685,
@@ -196,6 +202,12 @@
     "width": 1280,
     "height": 960,
     "srcSet": "/media/hero-image-480.webp 480w, /media/hero-image-800.webp 800w, /media/hero-image-1280.webp 1280w"
+  },
+  "/kisoro-immunization-figure.png": {
+    "src": "/media/kisoro-immunization-figure-685.webp",
+    "width": 685,
+    "height": 358,
+    "srcSet": "/media/kisoro-immunization-figure-480.webp 480w, /media/kisoro-immunization-figure-685.webp 685w"
   },
   "/Logo1.png": {
     "src": "/media/logo1-800.webp",

@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {buildSitemap,headMarkup,postPath,safeJson} from '../scripts/site-utils.js';
 import handler,{validateContact} from '../api/contact.js';
+import {work} from '../src/portfolioData.js';
 import sharp from 'sharp';
 
 test('XML and slugs cannot inject XML or additional route segments',()=>{
@@ -92,4 +93,16 @@ test('published photos have dimensions and no private metadata or originals',asy
     assert.equal(metadata.width,image.width);
     assert.equal(metadata.height,image.height);
   }
+});
+test('every publication and preprint has a local cover image',()=>{
+  const manifest=JSON.parse(fs.readFileSync('src/media-manifest.json','utf8'));
+  const papers=work.filter(item=>item.type==='Publication'||item.status==='Preprint');
+  assert.ok(papers.length>0);
+  for(const paper of papers){
+    assert.ok(paper.image,`${paper.id} has no cover image`);
+    const optimized=manifest[decodeURIComponent(paper.image)];
+    assert.ok(fs.existsSync(optimized?`dist${optimized.src}`:`dist${paper.image}`),`${paper.id} cover is missing from dist`);
+  }
+  const html=fs.readFileSync('dist/publications.html','utf8');
+  assert.equal((html.match(/class="publication-cover"/g)||[]).length,papers.length);
 });

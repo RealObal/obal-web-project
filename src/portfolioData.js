@@ -156,12 +156,15 @@ work.unshift({
 });
 const workPhotos={
   'drought-soya-bean':{image:'/agricultural-field-visit.webp',imagePosition:'center 40%',imageCaption:'Agricultural field visit'},
-  'community-based-experiential-learning':{image:'/cbel-cover.png',imagePosition:'center',imageCaption:'Conceptual framework: Community-Based Experiential Learning'},
+  'kisoro-immunization':{image:'/kisoro-immunization-figure.png',imagePosition:'center',imageCaption:'Article figure · Acomo et al. (2026), BMC Public Health'},
+  'cardiac-tamponade':{image:'/cardiac-tamponade-figure.jpg',imagePosition:'center',imageCaption:'Figure 3 · Okema et al. (2026), CC BY-NC 3.0 US'},
+  'sickle-cell-screening-gulu':{image:'/sickle-cell-screening-cover.svg',imagePosition:'center',imageCaption:'Original portfolio cover illustration'},
+  'community-based-experiential-learning':{image:'/cbel-cover.png',imagePosition:'center',imageCaption:'Figure 1 · Obal & Okema (2026), CC BY 4.0'},
+  'data-collected-intelligence-lost':{image:'/community-meal-preprint-cover.svg',imagePosition:'center',imageCaption:'Original portfolio cover illustration · Preprint'},
   'laminopabo-yata':{image:'/Problem.JPG',imagePosition:'center 45%',imageCaption:'Programme planning workshop'},
   'education-child-protection':{image:'/community-work.webp',imagePosition:'center',imageCaption:'Community learning in practice'},
   'parenting-caregiver-support':{image:'/field-photo-04.jpeg',imagePosition:'center 48%',imageCaption:'Community learning in practice'},
   'education-inequality-dashboard':{image:'/chart-data-desk.jpg',imagePosition:'center',imageCaption:'From data to visual insight'},
-  'data-collected-intelligence-lost':{image:'/field-photo-01.jpeg',imagePosition:'center',imageCaption:'Dialogue and shared learning'},
   'domestic-adoption':{image:'/Experience.JPEG',imagePosition:'center',imageCaption:'Community-centred research practice'},
   'child-protection-dashboard':{image:'/chart-data-desk.jpg',imagePosition:'center',imageCaption:'Dashboard development and analysis'},
   'community-development-dashboard':{image:'/M%26E%20collab.png',imagePosition:'center',imageCaption:'Collaborative analysis and reporting'},
